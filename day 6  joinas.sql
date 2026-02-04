@@ -1,0 +1,13 @@
+#create database joining;
+use joining;
+#create	table t1(sno int,sname varchar(22),mark int);
+#insert into	t1	values (1004,'karan',70);
+#delete from t1 where sno=1002;
+#select * from t1;
+#create table t2(sno int,sname varchar(22),mark int);
+#insert into	t2	values (1004,'thayu',65);
+select * from t1;
+select * from t2;
+#select	* from t1 right  join t2 on t1.sno=t2.sno where t1.sno is NULL union select * from t1 left join t2 on t1.sno=t2.sno where t2.sno is Null;
+select	* from t1 left join t2 on t1.sno=t2.sno where t2.sno is null;
+#where t1 is null or t2 is null;
